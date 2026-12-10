@@ -3,7 +3,7 @@
  "package": "modulegraph",
  "version": "1.0.0",
  "title": "مكتبة modulegraph للغة APL",
- "description": "مكتبة modulegraph للغة APL. كلمات عربية للغة APL تلف حزمة modulegraph.",
+ "description": "تحليل اعتماديات وحدات بايثون بأسماء عربية: إيجاد الوحدات وقراءة النتائج.",
  "entry": "modulegraph_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
